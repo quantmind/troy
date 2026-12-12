@@ -11,6 +11,18 @@ Keep entries compact: grouped bullets under `Fixed`, `Added`, `Changed` and
 what a caller does about it. Reasoning belongs in the code, beside the thing it
 explains.
 
+## v0.1.4
+
+Publish `Dec` in OpenAPI documents served with poem-openapi.
+
+Added
+
+- `openapi` feature, implementing poem-openapi's `Type`, `ParseFromJSON`,
+  `ParseFromParameter` and `ToJSON` for `Dec`. It appears in the schema as a
+  `string` with the `decimal` format, like `rust_decimal::Decimal`, is written
+  as a decimal string and read from a string or a JSON number, so a `Dec` field
+  can sit directly in a poem-openapi `Object` or query parameter.
+
 ## v0.1.3
 
 Square roots, and a rounding strategy on the operations that round.
