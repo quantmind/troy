@@ -4,6 +4,8 @@ mod decimal;
 mod div;
 mod format;
 mod mul;
+#[cfg(feature = "openapi")]
+mod openapi;
 mod ops;
 mod parse;
 mod round;
