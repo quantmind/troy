@@ -25,6 +25,7 @@ export const NAV: NavItem[] = [
   { path: "docs/design", label: "Design" },
   { path: "docs/memory-layout", label: "Memory layout" },
   { path: "docs/release-notes", label: "Release notes" },
+  { path: "docs/contributing", label: "Contributing" },
 ];
 
 export interface Link {
@@ -64,5 +65,9 @@ export const DOCS: Record<string, DocMeta> = {
   "release-notes": {
     title: "Release notes",
     lede: "One section per tagged release, newest first.",
+  },
+  contributing: {
+    title: "Contributing",
+    lede: "How changes are made here, and what a change has to pass before it lands.",
   },
 };

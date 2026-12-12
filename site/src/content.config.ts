@@ -9,7 +9,7 @@ import { defineCollection } from "astro:content";
 export const collections = {
   docs: defineCollection({
     loader: glob({
-      pattern: ["design.md", "memory-layout.md", "release-notes.md"],
+      pattern: ["contributing.md", "design.md", "memory-layout.md", "release-notes.md"],
       base: "../docs",
     }),
   }),
